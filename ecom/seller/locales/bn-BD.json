@@ -1,0 +1,103 @@
+{
+  "root": { "language": "বাংলা", "locale": "bn-BD" },
+  "Sidebar": {
+    "parent_label": {
+      "products": "পণ্যসমূহ",
+      "orders": "অর্ডার এবং পর্যালোচনা",
+      "marketing": "মার্কেটিং সেন্টার",
+      "data": "ডাটা ইনসাইট",
+      "learn": "শিখুন এবং বাড়ুন",
+      "store": "স্টোর",
+      "finance": "আর্থিক",
+      "setting": "সমর্থন",
+      "my_account": "আমার অ্যাকাউন্ট"
+    },
+    "child_label": {
+      "products": {
+        "manage": "পণ্য ম্যানেজ করুন",
+        "add": "পণ্য যোগ করুন"
+      },
+      "orders": {
+        "order": "অর্ডারগুলি",
+        "return": "আদান-প্রদান অর্ডার ফেরত দিন",
+        "review": "পর্যালোচনা"
+      },
+      "marketing": {
+        "campaign": "ক্যাম্পেইন",
+        "coupon": "কুপন",
+        "flash_sale": "ফ্ল্যাশ সেল"
+      },
+      "data": {
+        "business_advisor": "ব্যবসা উপদেষ্টা ",
+        "account_health": "অ্যাকাউন্ট হেলথ"
+      },
+      "learn": {
+        "university": "মোজাইফা বিশ্ববিদ্যালয়"
+      },
+      "store": {
+        "setting": "স্টোর সেটিং"
+      },
+      "finance": {
+        "my_income": "আমার আয়"
+      },
+      "setting": {
+        "help_center": "সহায়তা কেন্দ্র",
+        "chat_us": "আমাদের চ্যাট করুন"
+      },
+      "my_account": {
+        "settings": "সেটিংস",
+        "user_management": "ব্যবহারকারী ব্যবস্থাপনা",
+        "account_settings": "অ্যাকাউন্ট সেটিংস",
+        "chat_settings": "চ্যাট সেটিংস"
+      }
+    }
+  },
+  "Setting": {
+    "Account": {
+      "Breadcrumb": {
+        "home": "বাড়ি",
+        "setting": "সেটিংস",
+        "account_setting": "অ্যাকাউন্ট সেটিংস"
+      },
+
+      "Label": {
+        "login_email_address": "লগইন ইমেল ঠিকানা",
+        "login_phone_number": "লগইন ফোন নম্বর",
+        "password": "পাসওয়ার্ড"
+      }
+    }
+  },
+  "Auth": {
+    "Login": {
+      "Title": "পাসওয়ার্ড দিয়ে লগইন করুন",
+      "Placeholder": {
+        "username": "ইমেইল বা ফোন",
+        "password": "পাসওয়ার্ড"
+      },
+      "Button": "লগইন",
+      "info": {
+        "reset_password": "পাসওয়ার্ড রিসেট করুন",
+        "no_account": "অ্যাকাউন্ট নেই?",
+        "create": "একটি তৈরি করুন"
+      }
+    },
+
+    "Privacy": {
+      "terms": "শর্ত & নীতিমালা",
+      "privacy": "প্রাইভেসি পলিসি",
+      "and": "এবং",
+      "click_login": "পরবর্তীতে ক্লিক করার মাধ্যমে, আপনি এখানে সম্মতি দিচ্ছেন"
+    }
+  },
+  "Validations": {
+    "Login": {
+      "required": "প্রয়োজনীয়",
+      "invalid_email_or_phone": "বৈধ ইমেল বা ফোন নম্বর লিখুন"
+    }
+  },
+  "Error": {
+    "account_blocked": "আপনার অ্যাকাউন্ট ব্লক করা হয়েছে",
+    "account_suspended": "আপনার অ্যাকাউন্ট সাপ্সেন্ড করা হয়েছে",
+    "rejected_request": "আপনার অ্যাকাউন্ট রেজেস্ট্রেশন রিজেক্ট হয়েছে"
+  }
+}

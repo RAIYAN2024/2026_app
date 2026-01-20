@@ -1,0 +1,8 @@
+{
+  "watch": ["src/**/*"],
+  "ext": "ts",
+  "ignore": ["node_modules/**/*", "build/**/*"],
+  "delay": 1000,
+  "debug": true,
+  "exec": "tsx src/index.ts"
+}

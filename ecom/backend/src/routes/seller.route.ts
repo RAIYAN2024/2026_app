@@ -1,0 +1,14 @@
+import securityController from "@/controllers/security.controller";
+import sellerController from "@/controllers/seller.controller";
+import { authenticate } from "@/middlewares/auth";
+import { safeCsrf } from "@/middlewares/csrf";
+// import { csrfProtection } from "@/middlewares/csrf";
+import { Router } from "express";
+const router = Router();
+router.post("/signup", sellerController.createSeller);
+router.post("/login", safeCsrf(sellerController.loginSeller));
+router.post("/logout", securityController.logout);
+router.post("/delete", authenticate, sellerController.DeleteSeller);
+router.get("/me", authenticate, sellerController.Me);
+router.post("/refresh", securityController.refresh);
+export default router;

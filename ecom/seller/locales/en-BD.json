@@ -1,0 +1,104 @@
+{
+  "root": { "language": "English", "locale": "en-BD" },
+  "Sidebar": {
+    "parent_label": {
+      "products": "Products",
+      "orders": "Orders and Reviews",
+      "marketing": "Marketing Center",
+      "data": "Data Insight",
+      "learn": "Learn and Grow",
+      "store": "Store",
+      "finance": "Finance",
+      "setting": "Setting and Support",
+      "my_account": "My Account"
+    },
+    "child_label": {
+      "products": {
+        "manage": "Manage Products",
+        "add": "Add Products"
+      },
+      "orders": {
+        "order": "Orders",
+        "return": "Returns Orders",
+        "review": "Reviews"
+      },
+      "marketing": {
+        "campaign": "Campaign",
+        "coupon": "Coupon",
+        "flash_sale": "Flash Sale"
+      },
+      "data": {
+        "business_advisor": "Business Advisor",
+        "order": "Business Advisor",
+        "account_health": "Account Health"
+      },
+      "learn": {
+        "university": "Mozaifa University"
+      },
+      "store": {
+        "setting": "Store Setting"
+      },
+      "finance": {
+        "my_income": "My Income"
+      },
+      "setting": {
+        "help_center": "Help Center",
+        "chat_us": "Chat Us"
+      },
+      "my_account": {
+        "settings": "Settings",
+        "user_management": "User Management",
+        "account_settings": "Account Settings",
+        "chat_settings": "Chat Settings"
+      }
+    }
+  },
+  "Setting": {
+    "Account": {
+      "Breadcrumb": {
+        "home": "Home",
+        "setting": "Setting",
+        "account_setting": "Account Setting"
+      },
+      "Label": {
+        "login_email_address": "Login Email address",
+        "login_phone_number": "Login Phone number",
+        "password": "Password"
+      }
+    }
+  },
+  "Auth": {
+    "Login": {
+      "Title": "Login with Password",
+      "Placeholder": {
+        "username": "Email or Phone",
+        "password": "Password"
+      },
+      "Button": "Login",
+      "info": {
+        "reset_password": "Reset Password",
+        "no_account": "No Account?",
+        "create": "Create One"
+      }
+    },
+
+    "Privacy": {
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "and": "and",
+      "click_login": "By clicking Login, you agree to these"
+    }
+  },
+
+  "Validations": {
+    "Login": {
+      "required": "Required",
+      "invalid_email_or_phone": "enter valid email or phone number"
+    }
+  },
+  "Error": {
+    "account_blocked": "Your account is blocked",
+    "account_suspended": "Your account is suspended",
+    "rejected_request": "Your account is rejected"
+  }
+}
